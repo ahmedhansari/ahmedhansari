@@ -1,16 +1,27 @@
-## Hi there 👋
+<div dir="rtl">
 
-<!--
-**ahmedhansari/ahmedhansari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# مرحبًا، أنا أحمد 👋
 
-Here are some ideas to get you started:
+أبني تطبيقات عربية لأعمال حقيقية في ليبيا: مدارس ومتاجر ومطابخ منزلية. أهتم بأن تعمل دون إنترنت، وبأن تكون بسيطة على من يستخدمها كل يوم.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## المشروع المفتوح
+
+**[منصة المدرسة القرآنية](https://github.com/ahmedhansari/quran-school)**: سجل يومي لحلقات التحفيظ. يسجّل المعلم التسميع بلمسات قليلة حتى دون إنترنت، ويتابع ولي الأمر والمدير التقدم. في مرحلة ما قبل التجربة الميدانية.
+
+`Flutter` `NestJS` `PostgreSQL`
+
+## أعمل أيضًا على (مشاريع خاصة)
+
+- **إدارة المتاجر:** بيع ومخزون وديون ومحاسبة بالقيد المزدوج، على الهاتف والكمبيوتر ودون اتصال.
+- **طلبات الطعام المنزلي:** تطبيق للطاهيات ولوحة لإدارة الطلبات، مع إشعارات تلغرام.
+- **متابعة العملاء المحتملين:** أدوات يستخدمها Claude عبر MCP.
+
+## الأدوات
+
+`TypeScript` `Node.js` `Flutter` `PostgreSQL` `Supabase` `Electron` `Docker` `Cloudflare Workers`
+
+</div>
+
+---
+
+**English:** I'm Ahmed. I build Arabic-first, offline-capable apps for schools, shops and home kitchens in Libya. My open project is [quran-school](https://github.com/ahmedhansari/quran-school).
