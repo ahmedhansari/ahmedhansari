@@ -5,6 +5,10 @@ A subscription platform for running many shops: sales, inventory, debts and acco
 **Status:** built and tested, preparing for launch with a first group of shops.
 **Source code:** private.
 
+![Design preview of the Maksab dashboard](images/maksab-design-preview.jpg)
+
+*Design preview, shown with demo data.*
+
 ## What it does
 
 - **Works offline:** a shop keeps selling without internet, and its records sync later.

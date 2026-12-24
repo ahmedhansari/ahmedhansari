@@ -5,6 +5,14 @@ An Arabic desktop app for running a single shop on Windows, designed to work ent
 **Status:** installed and in use.
 **Source code:** private.
 
+## Screenshots
+
+![Kashf Store dashboard with today's sales, new orders and low stock](images/kashf-dashboard.png)
+
+![Kashf Store profit report by product](images/kashf-profit.png)
+
+*Shown with built-in demo data.*
+
 ## What it does
 
 - **Shop operations:** products, orders, invoices, customers, suppliers and shipping.
