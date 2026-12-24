@@ -10,8 +10,9 @@ I build Arabic-first apps for real businesses in Libya: schools, shops and home 
 
 ## Also working on (private projects)
 
-- **Shop management:** sales, inventory, debts and double-entry accounting, on phone and desktop, with offline support.
-- **Home-cooked food orders:** an app for cooks and a console for managing orders, with Telegram notifications.
+- **[Maksab](projects/maksab.md):** a platform for running many shops, with sales, inventory, debts and accounting that keep working offline.
+- **[Kashf Store](projects/kashf-store.md):** an offline Windows app for running a single shop, installed and in use.
+- **[Home Kitchens](projects/home-kitchens.md):** home-cooked food for events, with an app for cooks and a console for managing orders. In development.
 - **Lead tracking:** tools that Claude uses through MCP.
 
 ## Tools
