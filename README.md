@@ -1,27 +1,19 @@
-<div dir="rtl">
+# Hi, I'm Ahmed 👋
 
-# مرحبًا، أنا أحمد 👋
+I build Arabic-first apps for real businesses in Libya: schools, shops and home kitchens. I care about apps that work offline and stay simple for the people who use them every day.
 
-أبني تطبيقات عربية لأعمال حقيقية في ليبيا: مدارس ومتاجر ومطابخ منزلية. أهتم بأن تعمل دون إنترنت، وبأن تكون بسيطة على من يستخدمها كل يوم.
+## Open project
 
-## المشروع المفتوح
-
-**[منصة المدرسة القرآنية](https://github.com/ahmedhansari/quran-school)**: سجل يومي لحلقات التحفيظ. يسجّل المعلم التسميع بلمسات قليلة حتى دون إنترنت، ويتابع ولي الأمر والمدير التقدم. في مرحلة ما قبل التجربة الميدانية.
+**[Quran School Platform](https://github.com/ahmedhansari/quran-school)**: a daily record for Quran memorization circles. Teachers log recitations in a few taps, even offline, while parents and principals follow progress. Currently preparing for its field trial.
 
 `Flutter` `NestJS` `PostgreSQL`
 
-## أعمل أيضًا على (مشاريع خاصة)
+## Also working on (private projects)
 
-- **إدارة المتاجر:** بيع ومخزون وديون ومحاسبة بالقيد المزدوج، على الهاتف والكمبيوتر ودون اتصال.
-- **طلبات الطعام المنزلي:** تطبيق للطاهيات ولوحة لإدارة الطلبات، مع إشعارات تلغرام.
-- **متابعة العملاء المحتملين:** أدوات يستخدمها Claude عبر MCP.
+- **Shop management:** sales, inventory, debts and double-entry accounting, on phone and desktop, with offline support.
+- **Home-cooked food orders:** an app for cooks and a console for managing orders, with Telegram notifications.
+- **Lead tracking:** tools that Claude uses through MCP.
 
-## الأدوات
+## Tools
 
 `TypeScript` `Node.js` `Flutter` `PostgreSQL` `Supabase` `Electron` `Docker` `Cloudflare Workers`
-
-</div>
-
----
-
-**English:** I'm Ahmed. I build Arabic-first, offline-capable apps for schools, shops and home kitchens in Libya. My open project is [quran-school](https://github.com/ahmedhansari/quran-school).
